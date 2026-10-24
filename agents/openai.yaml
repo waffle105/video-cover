@@ -1,0 +1,4 @@
+interface:
+  display_name: "多平台视频封面"
+  short_description: "为抖音、小红书、视频号和B站设计封面文案，确认后直接制作各平台成品图"
+  default_prompt: "使用 $video-cover，根据我提供的平台和内容设计封面文案，待我确定后制作对应平台的封面图。"
